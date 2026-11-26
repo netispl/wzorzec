@@ -21,7 +21,7 @@
       command: "swapoff -a"
 
     - pause:
-        prompt: "PODAJ WERSJE UBUNTU DO INSTALACJI: 20/22"
+        prompt: "PODAJ WERSJE UBUNTU DO INSTALACJI: 22/24/26"
         echo: yes
       register: ubuntu_wer
 
